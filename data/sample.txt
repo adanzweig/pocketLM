@@ -1,0 +1,6 @@
+This is PocketLM, a tiny language model project.
+It includes a tokenizer, a simple transformer, and training + eval scripts.
+Replace this file with a larger corpus for real training.
+The quick brown fox jumps over the lazy dog.
+Transformers are sequence models with attention and feed-forward layers.
+We will attempt to learn patterns from text and generate new sequences.
